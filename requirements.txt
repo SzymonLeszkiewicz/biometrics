@@ -13,5 +13,5 @@ setuptools==69.2.0
 streamlit == 1.33.0
 tensorflow == 2.15.0 # https://github.com/serengil/deepface/issues/1106
 tf-keras == 2.15.0
-tqdm == 4.66.2
+tqdm == 4.66.3
 wheel == 0.43.0
